@@ -1,0 +1,9 @@
+name = input("Enter your name: ")
+print(name)
+
+
+num1 = int(input("enter first num : "))
+num2 = int(input("enter second num : "))
+print(num1 + num2)      
+
+# HAMESHA AGR HUM USER SE KOI BHI INPUT LETE HAI TOH WOH HAMEIN STRING KI FORM MEIN HI MILTA HAI. AGAR HUM USKO INTEGER YA FLOAT MEIN CONVERT KARNA CHAHTE HAI TOH HUM INT() YA FLOAT() FUNCTION KA USE KAR SAKTE HAI.
