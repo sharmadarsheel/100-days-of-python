@@ -1,0 +1,7 @@
+name = input("Enter your name: ")
+print(name)
+
+
+num1 = int(input("enter first num : "))
+num2 = int(input("enter second num : "))
+print(num1 + num2)       
