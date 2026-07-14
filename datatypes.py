@@ -17,3 +17,15 @@ print(3 + 5j)
 
 #string
 print("Chal be")
+
+#list
+print([1,2,3,4,5])
+
+#tuples
+print((1,2,3,4,5))
+
+#sets
+print({1,2,3,4,5})
+
+#dictionary
+print({"name":"John","age":30,"city":"New York"})
