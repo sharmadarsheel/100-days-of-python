@@ -22,3 +22,27 @@ x=1;y=0;z=5
 
 print(x,y,z)
 print(a,b,c)
+
+# --- Extra Notes on Variables ---
+# Same value to multiple variables in one line:
+p = q = r = 10
+print("p, q, r:", p, q, r)
+
+# Swapping two variables in Python (no third temp variable needed!):
+a, b = b, a
+print("After swap a, b:", a, b)
+
+# id() gives the memory address (identity) of the object a variable points to
+num = 42
+print("Value:", num, "Memory ID:", id(num))
+
+# Constants in Python:
+# Python does NOT have a strict 'const' keyword.
+# By convention, we write constant names in ALL CAPS to tell others "don't change this".
+PI = 3.14159
+MAX_SCORE = 100
+
+# Deleting a variable using 'del':
+temp = 50
+del temp
+# print(temp) -> NameError: name 'temp' is not defined
