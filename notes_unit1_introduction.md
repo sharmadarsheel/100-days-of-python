@@ -8,8 +8,8 @@
 
 | Unit | Topic | Status |
 | :--- | :--- | :--- |
-| **1. Introduction** | Features, Setup, Syntax, Variables, Data Types, Operators, I/O, Type Casting | **Done** (All files updated & added!) |
-| **2. Control Statements, Functions & Modules** | `if/elif/else`, Loops (`for`, `while`), `break`/`continue`/`pass`, Functions (positional, keyword, default, recursion), Lists, Tuples, Dicts, Sets, Strings, Text files | Pending — tell me when you finish! |
+| **1. Introduction** | Features, Setup, Syntax, Variables, Data Types, Literals, Indentation, Operators, I/O, Type Casting | **Done** (All files updated & added!) |
+| **2. Control Statements, Functions & Modules** | `if/elif/else`, Loops (`for`, `while`), `break`/`continue`/`pass`, Functions (positional, keyword, default, recursion), Lists, Tuples, Dicts, Sets, Strings, Text files | **In Progress** (`if-else` done; Loops, Functions & Data Structures left) |
 | **3. Python with Class & Object (OOP)** | Classes & Objects, `__init__`, Instance vs Class vars/methods, Single/Multilevel/Multiple Inheritance, Polymorphism, Encapsulation, Method Overriding | Pending |
 | **4. Exception Handling & File Handling** | Errors vs Exceptions, `try/except/else/finally`, `raise`, Opening/Reading/Writing files | Pending |
 | **5. Scientific Computing Modules** | NumPy, Pandas, Matplotlib, SciPy, SymPy | Pending |
